@@ -1,4 +1,4 @@
-# Viva La Tax TypeScript SDK & MCP Bridge (`@vivalatax/sdk`)
+# Viva La Tax TypeScript SDK & MCP Bridge (`vivalatax-sdk`)
 
 Zero-dependency TypeScript client SDK and Model Context Protocol (MCP) stdio bridge for [Viva La Tax](https://vivalatax.com/developers) — a stateless U.S. federal and state tax calculation, scenario comparison, and Form 1040 verification API with zero data retention (`store: false`).
 
@@ -15,7 +15,7 @@ Zero-dependency TypeScript client SDK and Model Context Protocol (MCP) stdio bri
 ## Install
 
 ```bash
-npm install @vivalatax/sdk
+npm install vivalatax-sdk
 ```
 
 Requires Node.js 18.18+ (or any runtime with standard Web `fetch`: Deno, Bun, Cloudflare Workers, or modern browsers). Zero runtime dependencies.
@@ -31,7 +31,7 @@ import {
   createVivaLaTaxClient,
   SANDBOX_CALCULATE_EXAMPLE,
   SANDBOX_COMPARE_ROTH_EXAMPLE,
-} from "@vivalatax/sdk";
+} from "vivalatax-sdk";
 
 const client = createVivaLaTaxClient({
   apiKey: process.env.TAX_ENGINE_API_KEY,
@@ -125,7 +125,7 @@ For MCP clients that expect a local stdio command, use the included `vivalatax-m
   "mcpServers": {
     "viva-la-tax": {
       "command": "npx",
-      "args": ["-y", "-p", "@vivalatax/sdk", "vivalatax-mcp"],
+      "args": ["-y", "-p", "vivalatax-sdk", "vivalatax-mcp"],
       "env": {
         "TAX_ENGINE_API_KEY": "txe_test_your_sandbox_key"
       }
@@ -152,4 +152,4 @@ TAX_ENGINE_API_KEY=txe_test_... node examples/verify-1040.mjs
 
 ## Architecture & Licensing
 
-The Viva La Tax calculation engine is a hosted commercial service operated by Utility Fueled LLC ([Pricing](https://vivalatax.com/developers/pricing) · [Terms](https://vivalatax.com/terms) · [Privacy](https://vivalatax.com/privacy)). This repository contains only the public MIT-licensed TypeScript HTTP client (`@vivalatax/sdk`), stdio MCP bridge (`vivalatax-mcp`), and fictional Sandbox examples.
+The Viva La Tax calculation engine is a hosted commercial service operated by Utility Fueled LLC ([Pricing](https://vivalatax.com/developers/pricing) · [Terms](https://vivalatax.com/terms) · [Privacy](https://vivalatax.com/privacy)). This repository contains only the public MIT-licensed TypeScript HTTP client (`vivalatax-sdk`), stdio MCP bridge (`vivalatax-mcp`), and fictional Sandbox examples.

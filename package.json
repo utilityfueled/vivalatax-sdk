@@ -1,5 +1,5 @@
 {
-  "name": "@vivalatax/sdk",
+  "name": "vivalatax-sdk",
   "version": "0.1.0",
   "description": "Zero-dependency TypeScript client SDK and MCP stdio bridge for the Viva La Tax stateless U.S. tax calculation API.",
   "type": "module",
@@ -8,7 +8,7 @@
   "homepage": "https://vivalatax.com/developers",
   "repository": {
     "type": "git",
-    "url": "https://github.com/utilityfueled/vivalatax-sdk.git"
+    "url": "git+https://github.com/utilityfueled/vivalatax-sdk.git"
   },
   "bugs": {
     "url": "https://github.com/utilityfueled/vivalatax-sdk/issues"
@@ -41,7 +41,7 @@
     }
   },
   "bin": {
-    "vivalatax-mcp": "./dist/bin/vivalatax-mcp.js"
+    "vivalatax-mcp": "dist/bin/vivalatax-mcp.js"
   },
   "files": [
     "dist",
