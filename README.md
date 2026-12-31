@@ -2,7 +2,15 @@
 
 # Viva La Tax TypeScript SDK & MCP Bridge (`vivalatax-sdk`)
 
+[![Viva La Tax MCP server on Glama](https://glama.ai/mcp/servers/utilityfueled/vivalatax-sdk/badges/score.svg)](https://glama.ai/mcp/servers/utilityfueled/vivalatax-sdk)
+
 Zero-dependency TypeScript client SDK and Model Context Protocol (MCP) stdio bridge for [Viva La Tax](https://vivalatax.com/developers) — a stateless U.S. federal and state tax calculation, scenario comparison, and Form 1040 verification API with zero data retention (`store: false`).
+
+### Inspect & Test on Glama
+
+Browse Viva La Tax's listing on [Glama MCP Servers](https://glama.ai/mcp/servers/utilityfueled/vivalatax-sdk) to:
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 - **Developer Hub:** https://vivalatax.com/developers
 - **Remote MCP Endpoint:** `https://vivalatax.com/api/mcp` ([MCP Guide](https://vivalatax.com/developers/mcp))
