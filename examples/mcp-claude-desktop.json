@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "viva-la-tax": {
+      "command": "npx",
+      "args": ["-y", "-p", "@vivalatax/sdk", "vivalatax-mcp"],
+      "env": {
+        "TAX_ENGINE_API_KEY": "txe_test_replace_with_your_key"
+      }
+    }
+  }
+}

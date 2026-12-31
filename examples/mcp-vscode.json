@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "viva-key",
+      "description": "Viva La Tax API key",
+      "password": true
+    }
+  ],
+  "servers": {
+    "viva-la-tax": {
+      "type": "http",
+      "url": "https://vivalatax.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:viva-key}"
+      }
+    }
+  }
+}

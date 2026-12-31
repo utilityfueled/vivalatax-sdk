@@ -1,0 +1,64 @@
+{
+  "name": "@vivalatax/sdk",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript client SDK and MCP stdio bridge for the Viva La Tax stateless U.S. tax calculation API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Utility Fueled LLC <https://vivalatax.com>",
+  "homepage": "https://vivalatax.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/utilityfueled/vivalatax-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/utilityfueled/vivalatax-sdk/issues"
+  },
+  "keywords": [
+    "vivalatax",
+    "tax",
+    "tax-api",
+    "us-tax",
+    "irs",
+    "form-1040",
+    "w2",
+    "roth-conversion",
+    "fintech",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "typescript",
+    "sdk"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "vivalatax-mcp": "./dist/bin/vivalatax-mcp.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/bin/vivalatax-mcp.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
