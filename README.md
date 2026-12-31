@@ -1,4 +1,6 @@
 # Viva La Tax TypeScript SDK & MCP Bridge (`vivalatax-sdk`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-utilityfueled-vivalatax-sdk-9be13977/badge.svg)](https://www.tensorblock.co/mcp/servers/github-utilityfueled-vivalatax-sdk-9be13977)
+
 
 Zero-dependency TypeScript client SDK and Model Context Protocol (MCP) stdio bridge for [Viva La Tax](https://vivalatax.com/developers) — a stateless U.S. federal and state tax calculation, scenario comparison, and Form 1040 verification API with zero data retention (`store: false`).
 
