@@ -1,6 +1,8 @@
 ![Viva La Tax — TypeScript SDK & MCP Server](assets/vivalatax-mcp-banner-1280x640.png)
 
 # Viva La Tax TypeScript SDK & MCP Bridge (`vivalatax-sdk`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-utilityfueled-vivalatax-sdk-9be13977/badge.svg)](https://www.tensorblock.co/mcp/servers/github-utilityfueled-vivalatax-sdk-9be13977)
+
 
 [![Viva La Tax MCP server on Glama](https://glama.ai/mcp/servers/utilityfueled/vivalatax-sdk/badges/score.svg)](https://glama.ai/mcp/servers/utilityfueled/vivalatax-sdk)
 
